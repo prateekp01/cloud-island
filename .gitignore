@@ -1,0 +1,6 @@
+# Private: names, letters and photos of real people
+together/data/
+
+__pycache__/
+.DS_Store
+*.log
