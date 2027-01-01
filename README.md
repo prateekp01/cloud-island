@@ -70,3 +70,4 @@ It uses three.js 0.147 on purpose: later versions drop the plain script files th
 ## Licence
 
 [MIT](LICENSE). Use it, change it and share it. three.js is also under the MIT licence.
+
